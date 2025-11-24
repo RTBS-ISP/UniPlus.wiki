@@ -5,8 +5,8 @@ UniPlus is a production-ready event management system designed for university co
 
 ## Documents
 | Document | Description |
-| :------- | :------: |
-| [Proposal](https://docs.google.com/document/d/1PUU9eeNQmIZhr4Q_JcI0-bQwxmWFWkun8FrizvdyFKM/edit?tab=t.0)  | A proposal document of this project  | 
+| :------- | :------ |
+| [Proposal](https://docs.google.com/document/d/1PUU9eeNQmIZhr4Q_JcI0-bQwxmWFWkun8FrizvdyFKM/edit?tab=t.0)  | Proposal document of this project  | 
 | [Figma](https://www.figma.com/design/vr85A1oEva0Z5o2g1DOuKO/ISP-project---UniPlus?node-id=6-19&t=C8X0VSM07uGfwKIz-1)  | Design of this project  |
 | [Planing & Tracking](https://docs.google.com/document/d/1PUU9eeNQmIZhr4Q_JcI0-bQwxmWFWkun8FrizvdyFKM/edit?tab=t.hzw3u5kt8j91)  | Planning and Goal for each sprint (1-6) |
 | [Review & Retrospective](https://docs.google.com/document/d/1PUU9eeNQmIZhr4Q_JcI0-bQwxmWFWkun8FrizvdyFKM/edit?tab=t.iehkji4jh6j4)  | Review and Retrospective for each sprint (1-6)  |
